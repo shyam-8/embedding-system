@@ -1,7 +1,7 @@
 # Fly.io Configuration for Face Embedding Service
 # Deploy with: flyctl launch (first time) or flyctl deploy
 
-app = "face-embedding-service"
+app = "face-enrollment-embedding-20260118"
 primary_region = "sin"  # Singapore - change as needed
 
 [build]
@@ -30,3 +30,4 @@ primary_region = "sin"  # Singapore - change as needed
   memory = "2gb"
   cpu_kind = "shared"
   cpus = 1
+
