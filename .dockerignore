@@ -1,0 +1,20 @@
+# Ignore these files in Docker build
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+.eggs
+dist
+build
+*.egg
+.git
+.gitignore
+.env
+.env.*
+*.md
+!README.md
+.vscode
+.idea
+*.log

@@ -1,0 +1,19 @@
+# Face Embedding Service Dependencies
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# InsightFace for face embeddings
+insightface>=0.7.3
+onnxruntime>=1.16.0
+
+# Image processing
+opencv-python-headless>=4.9.0
+numpy>=1.24.0
+
+# HTTP requests (for URL-based images)
+requests>=2.31.0
+
+# Pydantic for models
+pydantic>=2.5.0
